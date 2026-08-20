@@ -1,0 +1,38 @@
+<nav class="flex items-center justify-between px-8 py-4 border-b bg-white">
+
+  <div class="flex items-center cursor-pointer">
+      <img
+        src="logo.svg"
+        alt="EasyGo Logo"
+        class="h-9 w-auto"
+      />
+    </div>
+
+  <div class="flex items-center gap-6">
+
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+
+    <div class="relative">
+
+      <i class="fa-solid fa-cart-shopping text-xl"></i>
+
+      @if (cartCount > 0) {
+        <span
+          class="absolute -top-3 -right-3 bg-red-500 text-white text-xs
+                 w-5 h-5 flex items-center justify-center rounded-full">
+          {{ cartCount }}
+        </span>
+      }
+
+    </div>
+
+    <button
+      class="bg-indigo-600 text-white px-5 py-2 rounded-full">
+      Login
+    </button>
+
+  </div>
+
+</nav>
